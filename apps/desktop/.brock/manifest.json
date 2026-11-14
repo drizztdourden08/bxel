@@ -1,11 +1,11 @@
 {
-  "brock": "0.121.0",
-  "generatedAt": "2026-11-14T14:03:40.827Z",
+  "brock": "0.122.0",
+  "generatedAt": "2026-11-14T14:21:13.094Z",
   "modules": [
     {
       "id": "updater",
       "package": "@drizztdourden08/brock-updater",
-      "version": "0.121.0"
+      "version": "0.122.0"
     }
   ]
 }
