@@ -4,7 +4,7 @@
   "description": "Bxel's multi-file project container: the manifest, folder rules, path rules and the assistant access grant.",
   "type": "module",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": ">=24"
   },

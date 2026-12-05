@@ -4,7 +4,7 @@
   "description": "Bxel's pure indexed rasterizers: brushes, lines, shapes, fills, symmetry and the stroke compositor.",
   "type": "module",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": ">=24"
   },

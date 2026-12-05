@@ -4,7 +4,7 @@
   "description": "Bxel's document model: palette banks, sprites, the command engine, history and ids.",
   "type": "module",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": ">=24"
   },

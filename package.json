@@ -2,6 +2,7 @@
   "name": "bxel",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "devDependencies": {
     "@drizztdourden08/brock-build": "^0.122.0",

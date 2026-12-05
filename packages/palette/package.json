@@ -4,7 +4,7 @@
   "description": "Bxel's palette engine: colour counting, extraction, nearest and ordered-dither mapping, remap tables and usage reports.",
   "type": "module",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": ">=24"
   },

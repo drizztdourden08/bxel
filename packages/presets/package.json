@@ -4,7 +4,7 @@
   "description": "Bxel platform presets: bank, colour and size rules per target, colour snapping and rule checks.",
   "type": "module",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": ">=24"
   },
